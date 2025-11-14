@@ -5,8 +5,11 @@ services:
     build: .
     volumes:
       - ./knowledge_base:/app/knowledge_base
-      - ./index:/app/index  # 👈 Эта строка была добавлена
+      - ./index:/app/index
     working_dir: /app
-    command: python test_search.py
+#    command: python test_search.py
+    entrypoint: ["python", "rag_bot.py"]
     # ports:
     #   - "8000:8000"  # раскомментируйте, если будете запускать API
+    stdin_open: true
+    tty: true

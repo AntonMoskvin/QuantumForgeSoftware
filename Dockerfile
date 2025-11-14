@@ -15,5 +15,8 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY knowledge_base/ ./knowledge_base/
 COPY index/ ./index/
 COPY test_search.py .
+COPY rag_bot.py .
 
-CMD ["python", "test_search.py"]
+#CMD ["python", "test_search.py"]
+
+CMD ["python", "rag_bot.py"]
