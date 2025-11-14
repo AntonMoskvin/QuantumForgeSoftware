@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  rag-bot:
+    build: .
+    volumes:
+      - ./knowledge_base:/app/knowledge_base
+      - ./index:/app/index  # 👈 Эта строка была добавлена
+    working_dir: /app
+    command: python test_search.py
+    # ports:
+    #   - "8000:8000"  # раскомментируйте, если будете запускать API

@@ -1,0 +1,7 @@
+# requirements.txt
+langchain==0.2.16
+langchain-community==0.2.16
+faiss-cpu
+sentence-transformers
+fastapi
+uvicorn

@@ -1,0 +1,10 @@
+# .dockerignore
+*
+
+# Включить только нужные
+!knowledge_base/
+!index/
+!test_search.py
+!requirements.txt
+!Dockerfile
+!docker-compose.yml
