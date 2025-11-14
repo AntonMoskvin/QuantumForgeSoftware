@@ -1,0 +1,1 @@
+A navi-automaton is a specialized automaton designed for hyperspace navigation. It calculates safe jump coordinates and maintains Voidjump Engine stability. R2-D2 equivalent models are small, durable, and capable of interfacing with most starship systems.
