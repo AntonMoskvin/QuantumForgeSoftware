@@ -1,0 +1,15 @@
+# .dockerignore
+
+# Игнорировать всё
+*
+
+# Но включить:
+!knowledge_base/
+!index/
+!test_search.py
+!rag_bot.py
+!requirements.txt
+!Dockerfile
+!docker-compose.yml
+!terms_map.json
+!replace_logic.md
